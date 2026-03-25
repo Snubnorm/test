@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title> 
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    
+    
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.4.1/dist/MarkerCluster.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.4.1/dist/MarkerCluster.Default.css" />
+
+    
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    
+    <div id="map"></div>
+
+    <div id="panneau-lateral">
+        <div id="Les-boutons-lateraux"></div>
+    </div>
+    
+    <div id="bandeau-haut">
+        <div id="Les-boutons-haut"></div>
+    </div>
+    
+    <div id = "info-panneau" class="panneau-info">
+        <img id = "photo-panneau" src="" alt="Photo du Projet" />
+
+        <div id="texte-panneau">
+            <h2 id="titre-panneau">Titre</h2>
+            <p id="contenu-panneau">Contenu...</p>
+        </div>
+        
+    </div>
+    
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+   
+    <script src="https://unpkg.com/leaflet.markercluster@1.4.1/dist/leaflet.markercluster.js"></script> 
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+    
+    
+    <script src="script.js"></script>
+</body>
+</html>
